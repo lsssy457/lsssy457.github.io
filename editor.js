@@ -68,7 +68,7 @@ function editorContent(){
       ${both('languages',tr('Languages','语言'),p.languages||['',''])}
     </div></details>
     ${p.projects.map((q,i)=>`<details><summary>${esc(q.title)}</summary><div class="form-grid">
-      <label class="full"><input type="checkbox" name="show${i}" ${q.hidden?'':'checked'}>${tr('Include in portfolio and résumé','在作品集和简历中展示')}</label>
+      <label class="full"><input type="checkbox" name="show${i}" ${q.hidden?'':'checked'}>${tr('Include in portfolio and resume','在作品集和简历中展示')}</label>
       ${field('title'+i,tr('Project title','项目名称'),q.title,'text',false,true)}
       ${field('url'+i,tr('Project URL','作品链接'),q.url,'url')}
       ${both('meta'+i,tr('Role, genre & engine','职责、类型与引擎'),q.meta)}

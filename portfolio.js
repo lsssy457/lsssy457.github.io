@@ -43,7 +43,7 @@ function render(){
   $('.monogram').setAttribute('aria-label',read(p.name));
   $('h1').classList.toggle('long',read(p.name).length>11);
   $('#lead').textContent=read(p.lead);$('#bio').textContent=read(p.bio);
-  $('#tools').textContent=read(p.skills); const educationLine=$('#educationLine');if(educationLine)educationLine.textContent=read(p.education)||tr('Game Design · Second year','游戏设计专业 · 大二');$('#toolsLabel').hidden=!read(p.skills);
+  $('#tools').textContent=read(p.skills); const educationLine=$('#educationLine');if(educationLine)educationLine.textContent=read(p.education)||tr('Game Design · Second-year student','游戏设计专业 · 大二');$('#toolsLabel').hidden=!read(p.skills);
   $$('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===tr('en','zh')));
   label($('#navToggle'),tr('Menu','菜单'));label($('nav'),tr('Main navigation','主导航'));
   $$('button.close').forEach(b=>label(b,tr('Close','关闭')));
@@ -106,7 +106,7 @@ function resumeMarkup(){
   const file=embedded?p.pdfs?.[lang]:filename;
   const pdfLink=ready&&file?'<a class="btn primary" href="'+esc(file)+'" download="'+filename+'">'+icon('file')+tr('Download PDF','下载 PDF')+'</a>':'';
   const contact=(p.email?`<a href="mailto:${esc(p.email)}">${esc(p.email)}</a>`:'')+external(p.itch,esc(p.itch.replace(/^https?:\/\//,'').replace(/\/$/,'')))+external(p.linkedin,'LinkedIn')+external(p.portfolio,tr('Portfolio','个人网站'));
-  return `<article class="padded resume"><p class="eyebrow">${tr('Résumé','个人简历')}</p>
+  return `<article class="padded resume"><p class="eyebrow">${tr('Resume','个人简历')}</p>
   <h2 id="detailTitle">${esc(read(p.name))}</h2>
   <div>${tr('Game Design Student · Level Design','游戏设计专业学生 · 关卡设计方向')}</div>
   <div class="resume-contact">${contact}</div>
