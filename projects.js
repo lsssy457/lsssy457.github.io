@@ -4,12 +4,12 @@ const original = {
     "吕思仪"
   ],
   "lead": [
-    "I’m a second-year Game Design student at ArtCenter College of Design, focused on level and puzzle design. I build playable spaces and mechanics, then refine them through playtesting.",
-    "我目前在 ArtCenter College of Design 读游戏设计，大二，主要关注关卡与谜题设计。我喜欢把空间和机制做成可玩的原型，再通过试玩不断调整。"
+    "I’m a second-year Game Design student at ArtCenter College of Design, focusing on level and puzzle design. My work explores how spatial design and gameplay mechanics shape player experiences. Through prototyping and playtesting, I turn ideas into engaging, playable experiences.",
+    "我是 ArtCenter College of Design 游戏设计专业的大二学生，主要关注关卡与谜题设计。我的设计探索空间布局与玩法机制如何影响玩家体验，并通过制作原型和试玩，将想法转化为有趣且可玩的游戏体验。"
   ],
   "bio": [
-    "I’m Siyi Lyu (吕思仪), a Game Design student at ArtCenter College of Design. Outside of game design, I enjoy drawing, fishing, and singing. I’ve been drawing since childhood, and my love of nature and real-world environments often inspires the worlds I build. In level design, I care about how players read a space, understand its rules, and discover solutions on their own.\n\nI enjoy working directly in Unity and Unreal Engine, from building levels to prototyping interactions. In Low Gravity Delivery, I explored how to teach players to control momentum. In my resource-management system Uncharted Tides, I used spreadsheet simulations and playtests to examine risks, rewards, and dominant strategies. I’m currently interested in level design internship opportunities.",
-    "我是吕思仪（Siyi Lyu），就读于 ArtCenter College of Design 游戏设计专业。在游戏设计之外，我喜欢画画、钓鱼和唱歌。我从小就开始画画，对自然和现实环境的兴趣也常常为我构建的世界带来灵感。在关卡设计中，我关注的是玩家如何理解空间、掌握规则，并自己发现解决问题的方法。\n\n我喜欢直接在 Unity 和虚幻引擎里将设计做出来，从关卡搭建到交互原型。在 Low Gravity Delivery 中，我探索如何引导玩家掌握动量；在资源管理系统 Uncharted Tides 中，我通过表格模拟和试玩来分析风险、收益及主导策略。目前我希望寻找关卡设计方向的实习机会。"
+    "Hi, I'm Siyi Lyu (吕思仪), a Game Design student at ArtCenter College of Design, focusing on level and puzzle design.\n\nOutside of game design, I enjoy drawing, fishing, and singing. I've been drawing since childhood, and my love for nature and real-world environments often inspires the worlds I create. As a level designer, I'm interested in how players navigate spaces, understand gameplay mechanics, and discover solutions through exploration.\n\nI enjoy bringing ideas to life in Unity and Unreal Engine, from building levels to prototyping gameplay interactions. In Low Gravity Delivery, I explored how level design can teach players to control momentum. In Uncharted Tides, a resource-management system, I used spreadsheet simulations and playtesting to explore risk-reward balance and dominant strategies.\n\nI'm currently seeking internship opportunities in level design.",
+    "你好，我是吕思仪（Siyi Lyu），就读于 ArtCenter College of Design 游戏设计专业，主要关注关卡与谜题设计。\n\n在游戏设计之外，我喜欢画画、钓鱼和唱歌。我从小就开始画画，对自然和现实环境的热爱也常常为我创造的世界带来灵感。作为一名关卡设计师，我关注玩家如何在空间中探索、理解玩法机制，并通过探索发现解决问题的方法。\n\n我喜欢在 Unity 和虚幻引擎中将想法付诸实践，从关卡搭建到玩法交互原型。在 Low Gravity Delivery 中，我探索如何通过关卡设计引导玩家掌握动量。在资源管理系统 Uncharted Tides 中，我利用表格模拟与试玩探索风险与收益之间的平衡，以及主导策略。\n\n目前，我正在寻找关卡设计方向的实习机会。"
   ],
   "email": "lsy-2024@outlook.com",
   "itch": "https://lsssy.itch.io/",
